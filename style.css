@@ -1,0 +1,70 @@
+body {
+    font-family: 'Times New Roman', Times, serif;
+    max-width: 480px;
+    margin: 24px auto;
+    padding: 16px;
+    background: #fff;
+    color: rgb(0, 0, 0);
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 8;
+    margin-top: 16px;
+}
+
+input,
+button {
+    font: inherit;
+    padding: 8px;
+}
+
+button {
+    background: #2563eb;
+    color: white;
+    border: 0;
+    border-radius: 8px;
+}
+
+li {
+    display: flex;
+    justify-content: space-between;
+    gap: 8px;
+    margin-top: 8px;
+    padding: 8px;
+    background:white;
+    border-radius: 8px;
+}
+
+li span {
+    cursor: pointer;
+}
+
+li.done span {
+    text-decoration: line-through;
+    opacity: 0.6;
+}
+
+li button {
+    background: #dc2626;
+    flex-shrink: 0;
+}
+
+ul {
+    list-style: none;
+    padding: 0px;
+}
+
+#count,
+#empty-message {
+    color: #52606d;
+}
+
+li {
+    align-items: center;
+}
+
+li span {
+    overflow-wrap: anywhere;
+}
